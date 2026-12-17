@@ -1,9 +1,9 @@
 import { addLocaleMessages, t } from 'vue-fastedgy';
 
-import { de } from './locales/de.js';
-import { es } from './locales/es.js';
-import { fr } from './locales/fr.js';
-import { it } from './locales/it.js';
+import { de } from './translations/de.js';
+import { es } from './translations/es.js';
+import { fr } from './translations/fr.js';
+import { it } from './translations/it.js';
 
 // Handed over at import time, and merged the moment an application names its
 // i18n: a key the application already translates keeps its own wording.
